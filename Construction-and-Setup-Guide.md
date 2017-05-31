@@ -22,7 +22,9 @@ Solder the the 5kOhm trimmer R4
 14. Insert 25A fuse into at least one of the fuse holders.
 15. Plug PCB into PSU and power on.
 16. Use Voltmeter across output and adjust R3 until voltage reading is approximately 13.8V - Each PSU is different, the over-voltage cutoff is around this voltage so you may be able to go slightly higher, or might need to go slightly lower. While adjusting, if voltage drops to zero, then the overvoltage protection has been activated. Adjust R3 for lower voltage, unplug the PSU and wait until PSU fan stops, Plug in and resume adjustments.
+
 **If not using LM34**
+
 17. Adjust R4 for a suitable default fan voltage. As load increases the fan will also increase.
 
 
