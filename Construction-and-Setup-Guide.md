@@ -29,6 +29,6 @@ Solder the the 5kOhm trimmer R4
 
 **Current Sharing (for when using 2 PSUs)**
 Join PCB's together via the Current Share (CS).
-Join Power Output of one board, to the other board. **Caution: Outputs should be set to the same voltage or very similar voltages otherwise we risk damaging the PSU's and anything connected to them.
+Join Power Output of one board, to the other board. **Caution: Outputs should be set to the same voltage or very similar voltages otherwise we risk damaging the PSU's and anything connected to them.**
 
  
