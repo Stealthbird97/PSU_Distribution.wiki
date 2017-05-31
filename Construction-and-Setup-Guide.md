@@ -20,8 +20,8 @@ Solder the the 5kOhm trimmer R4
 13. Either Solder wires directly to IC1 or make use of jumper pins.
 
 14. Insert 25A fuse into at least one of the fuse holders.
-15. Plug PCB into PSU and power on.
-16. Use Voltmeter across output and adjust R3 until voltage reading is approximately 13.8V - Each PSU is different, the over-voltage cutoff is around this voltage so you may be able to go slightly higher, or might need to go slightly lower. While adjusting, if voltage drops to zero, then the overvoltage protection has been activated. Adjust R3 for lower voltage, unplug the PSU and wait until PSU fan stops, Plug in and resume adjustments.
+15. Plug PCB into PSU and power on at socket.
+16. Use Voltmeter across output and adjust R3 until voltage reading is approximately 13.8V - Each PSU is different, the over-voltage cutoff is around this voltage so you may be able to go slightly higher, or might need to go slightly lower. While adjusting, if voltage drops to zero, then the overvoltage protection has been activated. Adjust R3 for lower voltage, power off the PSU and wait until PSU fan stops, Plug in and resume adjustments.
 
 **If not using LM34**
 
