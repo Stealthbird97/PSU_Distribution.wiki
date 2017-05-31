@@ -27,7 +27,8 @@ Solder the the 5kOhm trimmer R4
 
 17. Adjust R4 for a suitable default fan voltage. As load increases the fan will also increase.
 
-
-
+**Current Sharing (for when using 2 PSUs)**
+Join PCB's together via the Current Share (CS).
+Join Power Output of one board, to the other board. **Caution: Outputs should be set to the same voltage or very similar voltages otherwise we risk damaging the PSU's and anything connected to them.
 
  
