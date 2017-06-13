@@ -7,7 +7,7 @@
 ![Fuse Holders Top](https://c1.staticflickr.com/5/4276/34472952853_b95b8bc078_b_d.jpg)
 ![Fuse Holders Bottom](https://c1.staticflickr.com/5/4273/34438999544_8c2f756610_b_d.jpg)
 
-**If using the LM34 skip step 5 and see **
+**If using the LM34 skip step 5**
 
 5. Solder the 1kOhm Trimmer R3
 Solder the the 5kOhm trimmer R4
